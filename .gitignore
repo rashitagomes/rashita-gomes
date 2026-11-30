@@ -1,0 +1,15 @@
+
+# Dataset - do not upload
+ridgeline_data_pack*/
+
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Sensitive configuration
+.env
+
+# Intermediate investigation outputs
+gps_results/

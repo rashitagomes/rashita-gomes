@@ -1,0 +1,36 @@
+Weather Network Health Report
+(To the network Coordinator)
+
+
+Q1 Which data is good enough for the spring climate summary?
+
+The below are the stations that need to be retained and is good enough
+
+S02: North Mesa School, air pressure
+On 21 March the recorded air pressure suddenly increased from 836.0 to 842.5  in just ten minutes The volunteers notes mention that the pressure board had been replaced that morning but had not been properly checked later this could explain the sudden change but it does not necessarily mean that all the readings are wrong
+
+S04: Foothills Community Garden,rainfall
+On 2 April the volunteer found leaves and a small birds nest blocking the rain gauge this could have prevented some rainfall from being collected and recorded correctly
+
+S07: Riverbend Farm, wind
+the stations wind measuring equipment was replaced with a different brand on 26 March but the volunteer says it appeared to be working we do not know  yetif it measures wind in exactly the same way as the previous equipment
+
+so to conclude the data od station S02,S04 and S07 should be good enough but still these measurements should be reviewed against nearby stations before the final climate summary is published
+
+03 — Where should the technician go next week?
+- Visit S05:Eastside Rec Centre first 
+
+ This station has two separate concerns
+ - unreliable humidity readings 
+ - GPS positions that do not match the station's registered location.
+
+ Between 7 and 11 March the station recorded 451 readings above 100% reaching as high as 105% there were kids also who noticed that the humidity remained at 100% despite sunny weather the volunteer raised the concern on 10 march.
+ The recorded GPS location is approximately 20.45 km away from the stations registered installation location.
+
+
+04 — Actions required
+Priority	Action
+High	Investigate clock and GPS inconsistencies
+High	Verify questionable sensor readings
+Medium	Review checksum and missing-data issues
+Routine	Continue monitoring reliable stations
